@@ -1,0 +1,9 @@
+{
+  "host": "http://192.168.100.1",
+  "password": "ваш_пароль_администратора",
+  "encryption": "auto",
+  "key": null,
+  "device_id": null,
+  "auto_refresh_sec": 15,
+  "favorites": []
+}
